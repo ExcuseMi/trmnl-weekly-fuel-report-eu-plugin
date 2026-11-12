@@ -1,19 +1,19 @@
 {
   "metadata": {
-    "last_updated": "2026-11-05T21:47:25+00:00",
-    "data_date": "2026-11-02",
-    "previous_data_date": "2026-10-26",
+    "last_updated": "2026-11-12T22:04:57+00:00",
+    "data_date": "2026-11-09",
+    "previous_data_date": "2026-11-02",
     "update_frequency": "weekly (every Thursday after 15:00 EET)",
-    "next_expected_update": "2026-11-05",
+    "next_expected_update": "2026-11-19",
     "data_freshness_days": "3",
     "source": "European Commission Weekly Oil Bulletin (official government dataset)",
     "source_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
     "source_type": "government_official",
     "collection_method": "automated_weekly_ingestion + manual_verification",
-    "overall_source_reliability": "0.8",
+    "overall_source_reliability": "0.95",
     "reliability_scale": "0.0 (unreliable) to 1.0 (authoritative)",
     "Source Reliability Scores by Data Category": "",
-    "fuel_prices": "0.8 (EC Oil Bulletin — official, weekly, machine-verified)",
+    "fuel_prices": "0.95 (EC Oil Bulletin — official, weekly, machine-verified)",
     "road_tolls_vignettes": "0.75 (manually curated, updated periodically)",
     "speed_limits": "0.90 (government sources, changes infrequently)",
     "bac_limits": "0.92 (government sources, changes rarely)",
@@ -21,8 +21,8 @@
     "emergency_numbers": "0.95 (official government data)",
     "economic_data": "0.85 (Eurostat, updated quarterly/annually)",
     "electricity_prices": "0.82 (Eurostat, semi-annual updates)",
-    "live_station_prices_fr_es_it": "0.80 (official gov't open data, collected as often as each feed updates: FR/ES/PT about hourly, IT daily)",
-    "price_breakdown_tax": "0.8 (derived from EC Oil Bulletin excise/VAT/tax sheets, same source)",
+    "live_station_prices_fr_es_it": "0.80 (official gov't open data, collected as often as each feed updates: FR/ES about hourly, IT daily)",
+    "price_breakdown_tax": "0.95 (derived from EC Oil Bulletin excise/VAT/tax sheets, same source)",
     "Per-Country Data Completeness (fuel prices)": "",
     "AT": {
       "value": 100.0,
@@ -139,11 +139,11 @@
   },
   "overview": {
     "EU Average (official EU-27 weighted average, European Commission) Euro 95 Petrol": {
-      "value": 1.929,
+      "value": 1.877,
       "unit": "EUR/L"
     },
     "EU Average (official EU-27 weighted average, European Commission) Diesel": {
-      "value": 2.154,
+      "value": 2.097,
       "unit": "EUR/L"
     },
     "EU Cheapest Petrol": {
@@ -151,7 +151,7 @@
       "unit": "EUR/L"
     },
     "EU Most Expensive Petrol": {
-      "value": 2.498,
+      "value": 2.391,
       "unit": "EUR/L"
     },
     "EU Cheapest Diesel": {
@@ -159,12 +159,22 @@
       "unit": "EUR/L"
     },
     "EU Most Expensive Diesel": {
-      "value": 2.529,
+      "value": 2.485,
       "unit": "EUR/L"
     },
     "Countries tracked": "27 EU member states",
     "Data available since": "2005-01-03",
-    "EUR/USD rate": "$1.1216 (ECB reference rate of 2026-11-02, the last fixing on or before the bulletin date 2026-11-02)"
+    "EUR/USD rate": "$1.1193 (ECB reference rate of 2026-11-09, the last fixing on or before the bulletin date 2026-11-09)",
+    "Cheapest petrol (Euro 95) in the EU, week of 9 November 2026": {
+      "value": 1.34,
+      "unit": "EUR/L"
+    },
+    "Cheapest diesel in the EU, week of 9 November 2026": {
+      "value": 1.21,
+      "unit": "EUR/L"
+    },
+    "Source": "European Commission Weekly Oil Bulletin, week of 9 November 2026. These are national weekly average pump prices with all taxes included, not prices at individual stations.",
+    "Full ranking": "https://www.fuel-prices.eu/cheapest-petrol-prices/ (petrol) and https://www.fuel-prices.eu/cheapest-diesel-prices/ (diesel)."
   },
   "country": {
     "name": "Poland",
@@ -172,43 +182,39 @@
     "fuel": {
       "euro_95_petrol": {
         "eur_per_l": {
-          "value": 1.456,
+          "value": 1.384,
           "unit": "EUR/L"
         },
         "eur_per_gal": {
-          "value": 5.51,
+          "value": 5.24,
           "unit": "EUR/gal"
         }
       },
       "diesel": {
         "eur_per_l": {
-          "value": 1.812,
+          "value": 1.753,
           "unit": "EUR/L"
         },
         "eur_per_gal": {
-          "value": 6.86,
+          "value": 6.64,
           "unit": "EUR/gal"
         }
       },
       "weekly_change": {
         "petrol": {
-          "value": -0.75,
+          "value": -4.95,
           "unit": "percent"
         },
         "diesel": {
-          "value": 1.74,
+          "value": -3.26,
           "unit": "percent"
         }
       },
       "vs_eu_avg": {
-        "value": -24.5,
+        "value": -26.3,
         "unit": "percent"
       },
       "trend_e95": [
-        {
-          "value": 1.812,
-          "unit": "EUR/L"
-        },
         {
           "value": 1.822,
           "unit": "EUR/L"
@@ -240,6 +246,10 @@
         {
           "value": 1.456,
           "unit": "EUR/L"
+        },
+        {
+          "value": 1.384,
+          "unit": "EUR/L"
         }
       ]
     },
@@ -250,11 +260,11 @@
       },
       "tank_50l": {
         "cost": {
-          "value": 72.8,
+          "value": 69.2,
           "unit": "EUR"
         },
         "labor_hours": {
-          "value": 9.3,
+          "value": 8.8,
           "unit": "hours"
         }
       },
@@ -270,8 +280,8 @@
     "road_costs": {
       "URL": "https://www.fuel-prices.eu/Poland/",
       "Also available in Polish": "https://www.fuel-prices.eu/lang/pl",
-      "last_updated": "2026-11-02",
-      "source_reliability": "0.8",
+      "last_updated": "2026-11-09",
+      "source_reliability": "0.95",
       "data_completeness": {
         "value": 100.0,
         "unit": "percent"
@@ -284,7 +294,9 @@
         "value": 0.777,
         "unit": "EUR"
       },
-      "Data points": "1091 weekly readings",
+      "Data points": "1092 weekly readings",
+      "Speed limits": "Urban 50 km/h, Rural 90 km/h, Motorway 140 km/h",
+      "BAC limit": "General 0.20‰, Novice 0.20‰, Professional 0.20‰",
       "A2 Wielkopolska (Świecko-Konin) (gate)": {
         "value": 32.43,
         "unit": "EUR"
