@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "last_updated": "2026-11-27T00:20:13+00:00",
-    "data_date": "2026-11-23",
-    "previous_data_date": "2026-11-16",
+    "last_updated": "2026-12-04T08:52:42+00:00",
+    "data_date": "2026-11-30",
+    "previous_data_date": "2026-11-23",
     "update_frequency": "weekly (every Thursday after 15:00 EET)",
-    "next_expected_update": "2026-12-03",
+    "next_expected_update": "2026-12-10",
     "data_freshness_days": "4",
     "source": "European Commission Weekly Oil Bulletin (official government dataset)",
     "source_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
@@ -139,19 +139,19 @@
   },
   "overview": {
     "EU Average (official EU-27 weighted average, European Commission) Euro 95 Petrol": {
-      "value": 1.778,
+      "value": 1.745,
       "unit": "EUR/L"
     },
     "EU Average (official EU-27 weighted average, European Commission) Diesel": {
-      "value": 2.0,
+      "value": 1.955,
       "unit": "EUR/L"
     },
     "EU Cheapest Petrol": {
-      "value": 1.308,
+      "value": 1.276,
       "unit": "EUR/L"
     },
     "EU Most Expensive Petrol": {
-      "value": 2.364,
+      "value": 2.324,
       "unit": "EUR/L"
     },
     "EU Cheapest Diesel": {
@@ -159,21 +159,21 @@
       "unit": "EUR/L"
     },
     "EU Most Expensive Diesel": {
-      "value": 2.393,
+      "value": 2.351,
       "unit": "EUR/L"
     },
     "Countries tracked": "27 EU member states",
     "Data available since": "2005-01-03",
-    "EUR/USD rate": "$1.0939 (ECB reference rate of 2026-11-23, the last fixing on or before the bulletin date 2026-11-23)",
-    "Cheapest petrol (Euro 95) in the EU, week of 23 November 2026": {
-      "value": 1.308,
+    "EUR/USD rate": "$1.0894 (ECB reference rate of 2026-11-30, the last fixing on or before the bulletin date 2026-11-30)",
+    "Cheapest petrol (Euro 95) in the EU, week of 30 November 2026": {
+      "value": 1.276,
       "unit": "EUR/L"
     },
-    "Cheapest diesel in the EU, week of 23 November 2026": {
+    "Cheapest diesel in the EU, week of 30 November 2026": {
       "value": 1.21,
       "unit": "EUR/L"
     },
-    "Source": "European Commission Weekly Oil Bulletin, week of 23 November 2026. These are national weekly average pump prices with all taxes included, not prices at individual stations.",
+    "Source": "European Commission Weekly Oil Bulletin, week of 30 November 2026. These are national weekly average pump prices with all taxes included, not prices at individual stations.",
     "Full ranking": "https://www.fuel-prices.eu/cheapest-petrol-prices/ (petrol) and https://www.fuel-prices.eu/cheapest-diesel-prices/ (diesel)."
   },
   "current_prices": [],
@@ -184,43 +184,39 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 1.57,
+            "value": 1.531,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 5.94,
+            "value": 5.8,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 1.986,
+            "value": 1.901,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 7.52,
+            "value": 7.2,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -2.3,
+            "value": -2.48,
             "unit": "percent"
           },
           "diesel": {
-            "value": -2.41,
+            "value": -4.28,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": -11.7,
+          "value": -12.3,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 1.956,
-            "unit": "EUR/L"
-          },
           {
             "value": 1.837,
             "unit": "EUR/L"
@@ -252,6 +248,10 @@
           {
             "value": 1.57,
             "unit": "EUR/L"
+          },
+          {
+            "value": 1.531,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -262,11 +262,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 78.5,
+            "value": 76.55,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 3.8,
+            "value": 3.7,
             "unit": "hours"
           }
         },
@@ -282,7 +282,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Austria/",
         "Also available in German": "https://www.fuel-prices.eu/lang/de",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -292,7 +292,7 @@
           "value": 0.876,
           "unit": "EUR"
         },
-        "Data points": "1092 weekly readings",
+        "Data points": "1093 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 100 km/h, Motorway 130 km/h",
         "BAC limit": "General 0.50‰, Novice 0.10‰, Professional 0.10‰",
         "1-Day Vignette (Digital)": {
@@ -342,43 +342,39 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 1.723,
+            "value": 1.681,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 6.52,
+            "value": 6.36,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 2.207,
+            "value": 2.148,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 8.35,
+            "value": 8.13,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -3.42,
+            "value": -2.44,
             "unit": "percent"
           },
           "diesel": {
-            "value": -3.16,
+            "value": -2.67,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": -3.1,
+          "value": -3.7,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 2.032,
-            "unit": "EUR/L"
-          },
           {
             "value": 1.959,
             "unit": "EUR/L"
@@ -410,6 +406,10 @@
           {
             "value": 1.723,
             "unit": "EUR/L"
+          },
+          {
+            "value": 1.681,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -420,11 +420,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 86.15,
+            "value": 84.05,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 4.6,
+            "value": 4.5,
             "unit": "hours"
           }
         },
@@ -440,7 +440,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Belgium/",
         "Also available in Dutch": "https://www.fuel-prices.eu/lang/nl",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -454,11 +454,11 @@
           "value": 1.01,
           "unit": "EUR"
         },
-        "Data points": "1093 weekly readings",
+        "Data points": "1094 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 90 km/h, Motorway 120 km/h",
         "BAC limit": "General 0.50‰, Novice 0.50‰, Professional 0.20‰",
         "Liefkenshoek Tunnel (tunnel)": {
-          "value": 7.0,
+          "value": 6.2,
           "unit": "EUR"
         }
       }
@@ -469,43 +469,39 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 1.484,
+            "value": 1.59,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 5.62,
+            "value": 6.02,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 1.82,
+            "value": 1.816,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 6.89,
+            "value": 6.87,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -2.5,
+            "value": 7.14,
             "unit": "percent"
           },
           "diesel": {
-            "value": -1.94,
+            "value": -0.22,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": -16.5,
+          "value": -8.9,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 1.675,
-            "unit": "EUR/L"
-          },
           {
             "value": 1.663,
             "unit": "EUR/L"
@@ -537,6 +533,10 @@
           {
             "value": 1.484,
             "unit": "EUR/L"
+          },
+          {
+            "value": 1.59,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -547,11 +547,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 74.2,
+            "value": 79.5,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 11.9,
+            "value": 12.7,
             "unit": "hours"
           }
         },
@@ -567,7 +567,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Bulgaria/",
         "Also available in Bulgarian": "https://www.fuel-prices.eu/lang/bg",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -577,7 +577,7 @@
           "value": 0.741,
           "unit": "EUR"
         },
-        "Data points": "946 weekly readings",
+        "Data points": "947 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 90 km/h, Motorway 140 km/h",
         "BAC limit": "General 0.50‰, Novice 0.50‰, Professional 0.50‰",
         "1-Day E-Vignette": {
@@ -612,31 +612,31 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 1.615,
+            "value": 1.585,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 6.11,
+            "value": 6.0,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 1.945,
+            "value": 1.915,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 7.36,
+            "value": 7.25,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -3.12,
+            "value": -1.86,
             "unit": "percent"
           },
           "diesel": {
-            "value": -1.47,
+            "value": -1.54,
             "unit": "percent"
           }
         },
@@ -645,10 +645,6 @@
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 1.808,
-            "unit": "EUR/L"
-          },
           {
             "value": 1.827,
             "unit": "EUR/L"
@@ -680,6 +676,10 @@
           {
             "value": 1.615,
             "unit": "EUR/L"
+          },
+          {
+            "value": 1.585,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -690,11 +690,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 80.75,
+            "value": 79.25,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 9.7,
+            "value": 9.5,
             "unit": "hours"
           }
         },
@@ -710,7 +710,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Croatia/",
         "Also available in Croatian": "https://www.fuel-prices.eu/lang/hr",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -720,11 +720,11 @@
           "value": 1.028,
           "unit": "EUR"
         },
-        "Data points": "676 weekly readings",
+        "Data points": "677 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 90 km/h, Motorway 130 km/h",
         "BAC limit": "General 0.50‰, Novice 0.00‰, Professional 0.00‰",
         "Zagreb - Split (A1) (gate)": {
-          "value": 26.4,
+          "value": 24.0,
           "unit": "EUR"
         },
         "Zagreb - Lipovac (A3) (gate)": {
@@ -754,43 +754,39 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 1.594,
+            "value": 1.552,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 6.03,
+            "value": 5.87,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 1.963,
+            "value": 1.94,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 7.43,
+            "value": 7.34,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -1.91,
+            "value": -2.63,
             "unit": "percent"
           },
           "diesel": {
-            "value": -1.16,
+            "value": -1.17,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": -10.3,
+          "value": -11.1,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 1.733,
-            "unit": "EUR/L"
-          },
           {
             "value": 1.744,
             "unit": "EUR/L"
@@ -822,6 +818,10 @@
           {
             "value": 1.594,
             "unit": "EUR/L"
+          },
+          {
+            "value": 1.552,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -832,11 +832,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 79.7,
+            "value": 77.6,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 8.2,
+            "value": 7.9,
             "unit": "hours"
           }
         },
@@ -852,7 +852,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Cyprus/",
         "Also available in Greek": "https://www.fuel-prices.eu/lang/el",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -862,7 +862,7 @@
           "value": 0.743,
           "unit": "EUR"
         },
-        "Data points": "1094 weekly readings",
+        "Data points": "1095 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 80 km/h, Motorway 100 km/h",
         "BAC limit": "General 0.50‰, Novice 0.20‰, Professional 0.20‰"
       }
@@ -873,43 +873,39 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 1.568,
+            "value": 1.523,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 5.94,
+            "value": 5.77,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 1.775,
+            "value": 1.71,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 6.72,
+            "value": 6.47,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -2.85,
+            "value": -2.87,
             "unit": "percent"
           },
           "diesel": {
-            "value": -2.37,
+            "value": -3.66,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": -11.8,
+          "value": -12.7,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 1.88,
-            "unit": "EUR/L"
-          },
           {
             "value": 1.847,
             "unit": "EUR/L"
@@ -941,6 +937,10 @@
           {
             "value": 1.568,
             "unit": "EUR/L"
+          },
+          {
+            "value": 1.523,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -951,11 +951,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 78.4,
+            "value": 76.15,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 8.5,
+            "value": 8.2,
             "unit": "hours"
           }
         },
@@ -971,7 +971,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Czechia/",
         "Also available in Czech": "https://www.fuel-prices.eu/lang/cs",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -981,7 +981,7 @@
           "value": 0.804,
           "unit": "EUR"
         },
-        "Data points": "1093 weekly readings",
+        "Data points": "1094 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 90 km/h, Motorway 130 km/h",
         "BAC limit": "General 0.00‰, Novice 0.00‰, Professional 0.00‰",
         "1-Day Vignette": {
@@ -1008,43 +1008,39 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 2.364,
+            "value": 2.324,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 8.95,
+            "value": 8.8,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 2.341,
+            "value": 2.301,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 8.86,
+            "value": 8.71,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": 0.0,
+            "value": -1.69,
             "unit": "percent"
           },
           "diesel": {
-            "value": -1.14,
+            "value": -1.71,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": 33.0,
+          "value": 33.1,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 2.658,
-            "unit": "EUR/L"
-          },
           {
             "value": 2.605,
             "unit": "EUR/L"
@@ -1076,6 +1072,10 @@
           {
             "value": 2.364,
             "unit": "EUR/L"
+          },
+          {
+            "value": 2.324,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -1086,11 +1086,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 118.2,
+            "value": 116.2,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 4.9,
+            "value": 4.8,
             "unit": "hours"
           }
         },
@@ -1106,7 +1106,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Denmark/",
         "Also available in Danish": "https://www.fuel-prices.eu/lang/da",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -1116,7 +1116,7 @@
           "value": 1.045,
           "unit": "EUR"
         },
-        "Data points": "1094 weekly readings",
+        "Data points": "1095 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 80 km/h, Motorway 130 km/h",
         "BAC limit": "General 0.50‰, Novice 0.20‰, Professional 0.50‰",
         "Øresund Bridge (bridge)": {
@@ -1135,43 +1135,39 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 1.709,
+            "value": 1.645,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 6.47,
+            "value": 6.23,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 2.001,
+            "value": 1.946,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 7.57,
+            "value": 7.37,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -2.4,
+            "value": -3.74,
             "unit": "percent"
           },
           "diesel": {
-            "value": -2.15,
+            "value": -2.75,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": -3.9,
+          "value": -5.8,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 1.928,
-            "unit": "EUR/L"
-          },
           {
             "value": 1.945,
             "unit": "EUR/L"
@@ -1203,6 +1199,10 @@
           {
             "value": 1.709,
             "unit": "EUR/L"
+          },
+          {
+            "value": 1.645,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -1213,11 +1213,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 85.45,
+            "value": 82.25,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 9.1,
+            "value": 8.7,
             "unit": "hours"
           }
         },
@@ -1233,17 +1233,21 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Estonia/",
         "Also available in Estonian": "https://www.fuel-prices.eu/lang/et",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
           "unit": "percent"
         },
+        "Note": {
+          "value": 0.005,
+          "unit": "EUR/L"
+        },
         "Historical range (since 2005-01-03)": {
           "value": 0.674,
           "unit": "EUR"
         },
-        "Data points": "1093 weekly readings",
+        "Data points": "1094 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 90 km/h, Motorway 110 km/h",
         "BAC limit": "General 0.20‰, Novice 0.20‰, Professional 0.20‰"
       }
@@ -1254,43 +1258,39 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 2.006,
+            "value": 1.967,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 7.59,
+            "value": 7.45,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 2.393,
+            "value": 2.351,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 9.06,
+            "value": 8.9,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -8.86,
+            "value": -1.94,
             "unit": "percent"
           },
           "diesel": {
-            "value": -6.67,
+            "value": -1.76,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": 12.8,
+          "value": 12.7,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 2.331,
-            "unit": "EUR/L"
-          },
           {
             "value": 2.37,
             "unit": "EUR/L"
@@ -1322,6 +1322,10 @@
           {
             "value": 2.006,
             "unit": "EUR/L"
+          },
+          {
+            "value": 1.967,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -1332,11 +1336,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 100.3,
+            "value": 98.35,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 5.7,
+            "value": 5.6,
             "unit": "hours"
           }
         },
@@ -1352,7 +1356,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Finland/",
         "Also available in Finnish": "https://www.fuel-prices.eu/lang/fi",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -1366,7 +1370,7 @@
           "value": 1.086,
           "unit": "EUR"
         },
-        "Data points": "1094 weekly readings",
+        "Data points": "1095 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 80 km/h, Motorway 120 km/h",
         "BAC limit": "General 0.50‰, Novice 0.50‰, Professional 0.50‰"
       }
@@ -1377,43 +1381,39 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 2.002,
+            "value": 1.959,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 7.58,
+            "value": 7.42,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 2.098,
+            "value": 2.019,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 7.94,
+            "value": 7.64,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -2.25,
+            "value": -2.15,
             "unit": "percent"
           },
           "diesel": {
-            "value": -1.18,
+            "value": -3.77,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": 12.6,
+          "value": 12.2,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 2.213,
-            "unit": "EUR/L"
-          },
           {
             "value": 2.212,
             "unit": "EUR/L"
@@ -1445,6 +1445,10 @@
           {
             "value": 2.002,
             "unit": "EUR/L"
+          },
+          {
+            "value": 1.959,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -1455,11 +1459,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 100.1,
+            "value": 97.95,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 6.1,
+            "value": 6.0,
             "unit": "hours"
           }
         },
@@ -1475,7 +1479,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/France/",
         "Also available in French": "https://www.fuel-prices.eu/lang/fr",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -1485,7 +1489,7 @@
           "value": 1.015,
           "unit": "EUR"
         },
-        "Data points": "1094 weekly readings",
+        "Data points": "1095 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 80 km/h, Motorway 130 km/h",
         "BAC limit": "General 0.50‰, Novice 0.20‰, Professional 0.20‰",
         "A89": {
@@ -1510,7 +1514,7 @@
         }
       },
       "notes": [
-        "... and 80 more (see country page)"
+        "... and 81 more (see country page)"
       ]
     },
     "DE": {
@@ -1519,43 +1523,39 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 1.964,
+            "value": 1.927,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 7.43,
+            "value": 7.29,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 2.125,
+            "value": 2.105,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 8.04,
+            "value": 7.97,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -3.25,
+            "value": -1.88,
             "unit": "percent"
           },
           "diesel": {
-            "value": -4.06,
+            "value": -0.94,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": 10.5,
+          "value": 10.4,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 2.345,
-            "unit": "EUR/L"
-          },
           {
             "value": 2.196,
             "unit": "EUR/L"
@@ -1587,6 +1587,10 @@
           {
             "value": 1.964,
             "unit": "EUR/L"
+          },
+          {
+            "value": 1.927,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -1597,11 +1601,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 98.2,
+            "value": 96.35,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 5.7,
+            "value": 5.5,
             "unit": "hours"
           }
         },
@@ -1617,7 +1621,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Germany/",
         "Also available in German": "https://www.fuel-prices.eu/lang/de",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -1627,7 +1631,7 @@
           "value": 1.077,
           "unit": "EUR"
         },
-        "Data points": "1094 weekly readings",
+        "Data points": "1095 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 100 km/h, Motorway: no general limit recorded",
         "BAC limit": "General 0.50‰, Novice 0.00‰, Professional 0.00‰",
         "Rossfeldpanoramastraße (gate)": {
@@ -1635,11 +1639,11 @@
           "unit": "EUR"
         },
         "Warnow Tunnel (Rostock) (tunnel)": {
-          "value": 5.1,
+          "value": 4.5,
           "unit": "EUR"
         },
         "Herren Tunnel (Lübeck) (tunnel)": {
-          "value": 2.1,
+          "value": 2.3,
           "unit": "EUR"
         }
       }
@@ -1650,43 +1654,39 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 1.923,
+            "value": 1.885,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 7.28,
+            "value": 7.14,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 1.995,
+            "value": 1.927,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 7.55,
+            "value": 7.29,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -2.34,
+            "value": -1.98,
             "unit": "percent"
           },
           "diesel": {
-            "value": -2.11,
+            "value": -3.41,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": 8.2,
+          "value": 8.0,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 2.205,
-            "unit": "EUR/L"
-          },
           {
             "value": 2.203,
             "unit": "EUR/L"
@@ -1718,6 +1718,10 @@
           {
             "value": 1.923,
             "unit": "EUR/L"
+          },
+          {
+            "value": 1.885,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -1728,11 +1732,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 96.15,
+            "value": 94.25,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 15.1,
+            "value": 14.8,
             "unit": "hours"
           }
         },
@@ -1748,7 +1752,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Greece/",
         "Also available in Greek": "https://www.fuel-prices.eu/lang/el",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -1758,7 +1762,7 @@
           "value": 0.748,
           "unit": "EUR"
         },
-        "Data points": "1093 weekly readings",
+        "Data points": "1094 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 90 km/h, Motorway 130 km/h",
         "BAC limit": "General 0.50‰, Novice 0.20‰, Professional 0.20‰",
         "Rio-Antirrio Bridge (bridge)": {
@@ -1792,43 +1796,39 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 1.555,
+            "value": 1.544,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 5.89,
+            "value": 5.84,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 1.86,
+            "value": 1.85,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 7.04,
+            "value": 7.0,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -4.6,
+            "value": -0.71,
             "unit": "percent"
           },
           "diesel": {
-            "value": -3.23,
+            "value": -0.54,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": -12.5,
+          "value": -11.5,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 1.729,
-            "unit": "EUR/L"
-          },
           {
             "value": 1.726,
             "unit": "EUR/L"
@@ -1850,7 +1850,7 @@
             "unit": "EUR/L"
           },
           {
-            "value": 1.75,
+            "value": 1.673,
             "unit": "EUR/L"
           },
           {
@@ -1859,6 +1859,10 @@
           },
           {
             "value": 1.555,
+            "unit": "EUR/L"
+          },
+          {
+            "value": 1.544,
             "unit": "EUR/L"
           }
         ]
@@ -1870,11 +1874,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 77.75,
+            "value": 77.2,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 12.3,
+            "value": 12.2,
             "unit": "hours"
           }
         },
@@ -1890,7 +1894,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Hungary/",
         "Also available in Hungarian": "https://www.fuel-prices.eu/lang/hu",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -1900,7 +1904,7 @@
           "value": 0.804,
           "unit": "EUR"
         },
-        "Data points": "1094 weekly readings",
+        "Data points": "1095 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 90 km/h, Motorway 130 km/h",
         "BAC limit": "General 0.00‰, Novice 0.00‰, Professional 0.00‰",
         "1-Day E-Matrica": {
@@ -1935,43 +1939,39 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 1.947,
+            "value": 1.827,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 7.37,
+            "value": 6.92,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 2.114,
+            "value": 2.014,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 8.0,
+            "value": 7.62,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": 0.0,
+            "value": -6.16,
             "unit": "percent"
           },
           "diesel": {
-            "value": 0.0,
+            "value": -4.73,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": 9.5,
+          "value": 4.7,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 1.972,
-            "unit": "EUR/L"
-          },
           {
             "value": 1.983,
             "unit": "EUR/L"
@@ -2003,6 +2003,10 @@
           {
             "value": 1.947,
             "unit": "EUR/L"
+          },
+          {
+            "value": 1.827,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -2013,11 +2017,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 97.35,
+            "value": 91.35,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 4.5,
+            "value": 4.2,
             "unit": "hours"
           }
         },
@@ -2032,7 +2036,7 @@
       },
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Ireland/",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -2046,10 +2050,10 @@
           "value": 0.937,
           "unit": "EUR"
         },
-        "Data points": "1094 weekly readings",
+        "Data points": "1095 weekly readings",
         "Speed limits": "Urban 30 km/h, Rural 60 km/h, Motorway 120 km/h",
         "BAC limit": "General 0.50‰, Novice 0.20‰, Professional 0.20‰",
-        "Dublin Port Tunnel (gate)": {
+        "Dublin Port Tunnel (tunnel)": {
           "value": 14.0,
           "unit": "EUR"
         },
@@ -2071,7 +2075,7 @@
         }
       },
       "notes": [
-        "... and 2 more (see country page)"
+        "... and 6 more (see country page)"
       ]
     },
     "IT": {
@@ -2080,43 +2084,39 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 1.942,
+            "value": 1.928,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 7.35,
+            "value": 7.3,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 2.195,
+            "value": 2.19,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 8.31,
+            "value": 8.29,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -1.42,
+            "value": -0.72,
             "unit": "percent"
           },
           "diesel": {
-            "value": -0.68,
+            "value": -0.23,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": 9.2,
+          "value": 10.5,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 2.156,
-            "unit": "EUR/L"
-          },
           {
             "value": 2.073,
             "unit": "EUR/L"
@@ -2148,6 +2148,10 @@
           {
             "value": 1.942,
             "unit": "EUR/L"
+          },
+          {
+            "value": 1.928,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -2158,11 +2162,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 97.1,
+            "value": 96.4,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 8.2,
+            "value": 8.1,
             "unit": "hours"
           }
         },
@@ -2178,17 +2182,21 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Italy/",
         "Also available in Italian": "https://www.fuel-prices.eu/lang/it",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
           "unit": "percent"
         },
+        "Note": {
+          "value": 0.673,
+          "unit": "EUR/L"
+        },
         "Historical range (since 2005-01-03)": {
           "value": 1.083,
           "unit": "EUR"
         },
-        "Data points": "1093 weekly readings",
+        "Data points": "1094 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 90 km/h, Motorway 130 km/h",
         "BAC limit": "General 0.50‰, Novice 0.00‰, Professional 0.00‰",
         "Mont Blanc Tunnel (IT->FR) (tunnel)": {
@@ -2222,43 +2230,39 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 1.719,
+            "value": 1.673,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 6.51,
+            "value": 6.33,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 1.967,
+            "value": 1.893,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 7.45,
+            "value": 7.17,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -1.77,
+            "value": -2.68,
             "unit": "percent"
           },
           "diesel": {
-            "value": -2.24,
+            "value": -3.76,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": -3.3,
+          "value": -4.1,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 2.038,
-            "unit": "EUR/L"
-          },
           {
             "value": 1.962,
             "unit": "EUR/L"
@@ -2290,6 +2294,10 @@
           {
             "value": 1.719,
             "unit": "EUR/L"
+          },
+          {
+            "value": 1.673,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -2300,11 +2308,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 85.95,
+            "value": 83.65,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 10.9,
+            "value": 10.6,
             "unit": "hours"
           }
         },
@@ -2320,7 +2328,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Latvia/",
         "Also available in Latvian": "https://www.fuel-prices.eu/lang/lv",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -2334,7 +2342,7 @@
           "value": 0.714,
           "unit": "EUR"
         },
-        "Data points": "1094 weekly readings",
+        "Data points": "1095 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 90 km/h, Motorway 110 km/h",
         "BAC limit": "General 0.50‰, Novice 0.20‰, Professional 0.50‰",
         "Jūrmala Entry Pass (gate)": {
@@ -2349,43 +2357,39 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 1.717,
+            "value": 1.684,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 6.5,
+            "value": 6.37,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 2.154,
+            "value": 2.131,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 8.15,
+            "value": 8.07,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -2.66,
+            "value": -1.92,
             "unit": "percent"
           },
           "diesel": {
-            "value": -0.55,
+            "value": -1.07,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": -3.4,
+          "value": -3.5,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 1.954,
-            "unit": "EUR/L"
-          },
           {
             "value": 1.938,
             "unit": "EUR/L"
@@ -2417,6 +2421,10 @@
           {
             "value": 1.717,
             "unit": "EUR/L"
+          },
+          {
+            "value": 1.684,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -2427,11 +2435,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 85.85,
+            "value": 84.2,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 8.3,
+            "value": 8.2,
             "unit": "hours"
           }
         },
@@ -2447,7 +2455,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Lithuania/",
         "Also available in Lithuanian": "https://www.fuel-prices.eu/lang/lt",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -2457,7 +2465,7 @@
           "value": 0.699,
           "unit": "EUR"
         },
-        "Data points": "1094 weekly readings",
+        "Data points": "1095 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 90 km/h, Motorway 130 km/h",
         "BAC limit": "General 0.40‰, Novice 0.00‰, Professional 0.00‰",
         "Curonian Spit (Neringa) Entry (gate)": {
@@ -2482,33 +2490,29 @@
         },
         "diesel": {
           "eur_per_l": {
-            "value": 1.904,
+            "value": 1.871,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 7.21,
+            "value": 7.08,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -2.26,
+            "value": 0.0,
             "unit": "percent"
           },
           "diesel": {
-            "value": -4.18,
+            "value": -1.73,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": -12.3,
+          "value": -10.7,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 1.888,
-            "unit": "EUR/L"
-          },
           {
             "value": 1.837,
             "unit": "EUR/L"
@@ -2535,6 +2539,10 @@
           },
           {
             "value": 1.595,
+            "unit": "EUR/L"
+          },
+          {
+            "value": 1.559,
             "unit": "EUR/L"
           },
           {
@@ -2570,7 +2578,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Luxembourg/",
         "Also available in French": "https://www.fuel-prices.eu/lang/fr",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -2580,7 +2588,7 @@
           "value": 0.861,
           "unit": "EUR"
         },
-        "Data points": "1094 weekly readings",
+        "Data points": "1095 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 90 km/h, Motorway 130 km/h",
         "BAC limit": "General 0.50‰, Novice 0.20‰, Professional 0.20‰"
       }
@@ -2620,7 +2628,7 @@
           }
         },
         "vs_eu_avg": {
-          "value": -24.6,
+          "value": -23.2,
           "unit": "percent"
         },
         "trend_e95": [
@@ -2688,7 +2696,7 @@
       },
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Malta/",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -2702,7 +2710,7 @@
           "value": 0.863,
           "unit": "EUR"
         },
-        "Data points": "1093 weekly readings",
+        "Data points": "1094 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 80 km/h, Motorway 80 km/h",
         "BAC limit": "General 0.80‰, Novice 0.20‰, Professional 0.20‰",
         "Valletta CVA (Congestion Charge) (gate)": {
@@ -2727,33 +2735,29 @@
         },
         "diesel": {
           "eur_per_l": {
-            "value": 2.22,
+            "value": 2.196,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 8.4,
+            "value": 8.31,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -2.19,
+            "value": 0.0,
             "unit": "percent"
           },
           "diesel": {
-            "value": -3.23,
+            "value": -1.08,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": 18.4,
+          "value": 20.5,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 2.465,
-            "unit": "EUR/L"
-          },
           {
             "value": 2.432,
             "unit": "EUR/L"
@@ -2780,6 +2784,10 @@
           },
           {
             "value": 2.151,
+            "unit": "EUR/L"
+          },
+          {
+            "value": 2.104,
             "unit": "EUR/L"
           },
           {
@@ -2815,7 +2823,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Netherlands/",
         "Also available in Dutch": "https://www.fuel-prices.eu/lang/nl",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -2829,11 +2837,15 @@
           "value": 1.193,
           "unit": "EUR"
         },
-        "Data points": "1094 weekly readings",
+        "Data points": "1095 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 80 km/h, Motorway 100 km/h",
         "BAC limit": "General 0.50‰, Novice 0.20‰, Professional 0.50‰",
         "Kiltunnel (tunnel)": {
           "value": 2.0,
+          "unit": "EUR"
+        },
+        "A24 Blankenburgverbinding (e-TOL) (tunnel)": {
+          "value": 1.57,
           "unit": "EUR"
         }
       }
@@ -2844,43 +2856,39 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 1.308,
+            "value": 1.276,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 4.95,
+            "value": 4.83,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 1.626,
+            "value": 1.566,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 6.16,
+            "value": 5.93,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -3.25,
+            "value": -2.45,
             "unit": "percent"
           },
           "diesel": {
-            "value": -2.98,
+            "value": -3.69,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": -26.4,
+          "value": -26.9,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 1.853,
-            "unit": "EUR/L"
-          },
           {
             "value": 1.52,
             "unit": "EUR/L"
@@ -2912,6 +2920,10 @@
           {
             "value": 1.308,
             "unit": "EUR/L"
+          },
+          {
+            "value": 1.276,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -2922,11 +2934,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 65.4,
+            "value": 63.8,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 8.3,
+            "value": 8.1,
             "unit": "hours"
           }
         },
@@ -2942,7 +2954,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Poland/",
         "Also available in Polish": "https://www.fuel-prices.eu/lang/pl",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -2956,7 +2968,7 @@
           "value": 0.777,
           "unit": "EUR"
         },
-        "Data points": "1094 weekly readings",
+        "Data points": "1095 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 90 km/h, Motorway 140 km/h",
         "BAC limit": "General 0.20‰, Novice 0.20‰, Professional 0.20‰",
         "A2 Wielkopolska (Świecko-Konin) (gate)": {
@@ -2986,31 +2998,31 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 1.856,
+            "value": 1.823,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 7.03,
+            "value": 6.9,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 2.04,
+            "value": 1.986,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 7.72,
+            "value": 7.52,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -1.64,
+            "value": -1.78,
             "unit": "percent"
           },
           "diesel": {
-            "value": -1.83,
+            "value": -2.65,
             "unit": "percent"
           }
         },
@@ -3019,10 +3031,6 @@
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 2.099,
-            "unit": "EUR/L"
-          },
           {
             "value": 2.081,
             "unit": "EUR/L"
@@ -3054,6 +3062,10 @@
           {
             "value": 1.856,
             "unit": "EUR/L"
+          },
+          {
+            "value": 1.823,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -3064,11 +3076,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 92.8,
+            "value": 91.15,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 10.6,
+            "value": 10.4,
             "unit": "hours"
           }
         },
@@ -3084,7 +3096,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Portugal/",
         "Also available in Portuguese": "https://www.fuel-prices.eu/lang/pt",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -3094,7 +3106,7 @@
           "value": 0.996,
           "unit": "EUR"
         },
-        "Data points": "1094 weekly readings",
+        "Data points": "1095 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 90 km/h, Motorway 120 km/h",
         "BAC limit": "General 0.50‰, Novice 0.20‰, Professional 0.20‰",
         "A1": {
@@ -3128,43 +3140,39 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 1.694,
+            "value": 1.674,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 6.41,
+            "value": 6.34,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 1.964,
+            "value": 1.927,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 7.43,
+            "value": 7.29,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -4.08,
+            "value": -1.18,
             "unit": "percent"
           },
           "diesel": {
-            "value": -2.0,
+            "value": -1.88,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": -4.7,
+          "value": -4.1,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 1.897,
-            "unit": "EUR/L"
-          },
           {
             "value": 1.886,
             "unit": "EUR/L"
@@ -3196,6 +3204,10 @@
           {
             "value": 1.694,
             "unit": "EUR/L"
+          },
+          {
+            "value": 1.674,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -3206,11 +3218,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 84.7,
+            "value": 83.7,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 13.3,
+            "value": 13.1,
             "unit": "hours"
           }
         },
@@ -3226,7 +3238,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Romania/",
         "Also available in Romanian": "https://www.fuel-prices.eu/lang/ro",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -3236,7 +3248,7 @@
           "value": 0.666,
           "unit": "EUR"
         },
-        "Data points": "947 weekly readings",
+        "Data points": "948 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 90 km/h, Motorway 130 km/h",
         "BAC limit": "General 0.00‰, Novice 0.00‰, Professional 0.00‰",
         "Rovinieta (1-Day, Euro 6 car)": {
@@ -3275,43 +3287,39 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 1.571,
+            "value": 1.535,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 5.95,
+            "value": 5.81,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 1.854,
+            "value": 1.803,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 7.02,
+            "value": 6.83,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -3.26,
+            "value": -2.29,
             "unit": "percent"
           },
           "diesel": {
-            "value": -2.06,
+            "value": -2.75,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": -11.6,
+          "value": -12.1,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 1.853,
-            "unit": "EUR/L"
-          },
           {
             "value": 1.845,
             "unit": "EUR/L"
@@ -3343,6 +3351,10 @@
           {
             "value": 1.571,
             "unit": "EUR/L"
+          },
+          {
+            "value": 1.535,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -3353,11 +3365,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 78.55,
+            "value": 76.75,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 10.9,
+            "value": 10.7,
             "unit": "hours"
           }
         },
@@ -3373,7 +3385,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Slovakia/",
         "Also available in Slovak": "https://www.fuel-prices.eu/lang/sk",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -3383,7 +3395,7 @@
           "value": 0.845,
           "unit": "EUR"
         },
-        "Data points": "1094 weekly readings",
+        "Data points": "1095 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 90 km/h, Motorway 130 km/h",
         "BAC limit": "General 0.00‰, Novice 0.00‰, Professional 0.00‰",
         "1-Day E-Vignette": {
@@ -3410,43 +3422,39 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 1.482,
+            "value": 1.435,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 5.61,
+            "value": 5.43,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 1.833,
+            "value": 1.777,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 6.94,
+            "value": 6.73,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -5.48,
+            "value": -3.17,
             "unit": "percent"
           },
           "diesel": {
-            "value": -3.73,
+            "value": -3.06,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": -16.6,
+          "value": -17.8,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 1.745,
-            "unit": "EUR/L"
-          },
           {
             "value": 1.763,
             "unit": "EUR/L"
@@ -3478,6 +3486,10 @@
           {
             "value": 1.482,
             "unit": "EUR/L"
+          },
+          {
+            "value": 1.435,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -3488,11 +3500,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 74.1,
+            "value": 71.75,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 6.0,
+            "value": 5.8,
             "unit": "hours"
           }
         },
@@ -3508,7 +3520,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Slovenia/",
         "Also available in Slovenian": "https://www.fuel-prices.eu/lang/sl",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -3518,7 +3530,7 @@
           "value": 0.82,
           "unit": "EUR"
         },
-        "Data points": "1094 weekly readings",
+        "Data points": "1095 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 90 km/h, Motorway 130 km/h",
         "BAC limit": "General 0.50‰, Novice 0.00‰, Professional 0.00‰",
         "Vignette Slovenia (7-Day)": {
@@ -3541,43 +3553,39 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 1.56,
+            "value": 1.497,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 5.91,
+            "value": 5.67,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 1.792,
+            "value": 1.731,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 6.78,
+            "value": 6.55,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -3.94,
+            "value": -4.04,
             "unit": "percent"
           },
           "diesel": {
-            "value": -2.45,
+            "value": -3.4,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": -12.2,
+          "value": -14.2,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 1.94,
-            "unit": "EUR/L"
-          },
           {
             "value": 1.849,
             "unit": "EUR/L"
@@ -3609,6 +3617,10 @@
           {
             "value": 1.56,
             "unit": "EUR/L"
+          },
+          {
+            "value": 1.497,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -3619,11 +3631,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 78.0,
+            "value": 74.85,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 5.9,
+            "value": 5.7,
             "unit": "hours"
           }
         },
@@ -3639,7 +3651,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Spain/",
         "Also available in Spanish": "https://www.fuel-prices.eu/lang/es",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 99.9,
@@ -3649,13 +3661,9 @@
           "value": 0.825,
           "unit": "EUR"
         },
-        "Data points": "1092 weekly readings",
+        "Data points": "1093 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 90 km/h, Motorway 120 km/h",
         "BAC limit": "General 0.50‰, Novice 0.30‰, Professional 0.30‰",
-        "AP-68": {
-          "value": 39.9,
-          "unit": "EUR"
-        },
         "AP-9": {
           "value": 28.1,
           "unit": "EUR"
@@ -3671,10 +3679,14 @@
         "C-16": {
           "value": 14.56,
           "unit": "EUR"
+        },
+        "AP-36": {
+          "value": 14.15,
+          "unit": "EUR"
         }
       },
       "notes": [
-        "... and 27 more (see country page)"
+        "... and 26 more (see country page)"
       ]
     },
     "SE": {
@@ -3683,43 +3695,39 @@
       "fuel": {
         "euro_95_petrol": {
           "eur_per_l": {
-            "value": 1.359,
+            "value": 1.324,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 5.14,
+            "value": 5.01,
             "unit": "EUR/gal"
           }
         },
         "diesel": {
           "eur_per_l": {
-            "value": 1.814,
+            "value": 1.785,
             "unit": "EUR/L"
           },
           "eur_per_gal": {
-            "value": 6.87,
+            "value": 6.76,
             "unit": "EUR/gal"
           }
         },
         "weekly_change": {
           "petrol": {
-            "value": -3.48,
+            "value": -2.58,
             "unit": "percent"
           },
           "diesel": {
-            "value": -5.03,
+            "value": -1.6,
             "unit": "percent"
           }
         },
         "vs_eu_avg": {
-          "value": -23.6,
+          "value": -24.1,
           "unit": "percent"
         },
         "trend_e95": [
-          {
-            "value": 1.595,
-            "unit": "EUR/L"
-          },
           {
             "value": 1.589,
             "unit": "EUR/L"
@@ -3751,6 +3759,10 @@
           {
             "value": 1.359,
             "unit": "EUR/L"
+          },
+          {
+            "value": 1.324,
+            "unit": "EUR/L"
           }
         ]
       },
@@ -3761,11 +3773,11 @@
         },
         "tank_50l": {
           "cost": {
-            "value": 67.95,
+            "value": 66.2,
             "unit": "EUR"
           },
           "labor_hours": {
-            "value": 4.0,
+            "value": 3.9,
             "unit": "hours"
           }
         },
@@ -3781,7 +3793,7 @@
       "road_costs": {
         "URL": "https://www.fuel-prices.eu/Sweden/",
         "Also available in Swedish": "https://www.fuel-prices.eu/lang/sv",
-        "last_updated": "2026-11-23",
+        "last_updated": "2026-11-30",
         "source_reliability": "0.95",
         "data_completeness": {
           "value": 100.0,
@@ -3791,7 +3803,7 @@
           "value": 0.924,
           "unit": "EUR"
         },
-        "Data points": "1094 weekly readings",
+        "Data points": "1095 weekly readings",
         "Speed limits": "Urban 50 km/h, Rural 70 km/h, Motorway 120 km/h",
         "BAC limit": "General 0.20‰, Novice 0.20‰, Professional 0.20‰",
         "Öresund Bridge (SE Side) (bridge)": {
